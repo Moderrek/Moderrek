@@ -1,15 +1,26 @@
-## Tymon Woźniak
+# Tymon Woźniak
 
-Hi, I'm 19 year-old software developer from Łódź, Poland,
-with a reductionist approach to software.  
+Software developer from Łódź, Poland, interested in computer science, mathematics, and
+understanding technology from first principles.
 
-I enjoy programming, developer tooling and understanding how software works.
+I enjoy building software from scratch, exploring abstractions and understanding what happens
+beneath them.
 
-### Technical Stack
+## Interests
 
-- **Languages:** C, C++, Java, JavaScript/TypeScript
-- **Tools:** Linux, Git, CMake, GCC/Clang
+- Low-level programming and systems
+- Programming languages and interpreters
+- Mathematics and computational methods
+- Computer graphics and embedded systems
 
-### Current Focus
+## Technologies
 
-- Learning Go programming language.
+**Languages:** C, C++, Go, Python, Java, JavaScript/TypeScript
+
+**Tools:** Linux, Git, CMake, GCC, Clang, ESP-IDF
+
+## Achievements
+
+- MORE competition laureate - [Lodz University of Technology](https://p.lodz.pl/en)
+- InfoSukces competition laureate - [Lodz University of Technology](https://p.lodz.pl/en)
+- Erasmus+ participant - international internship in Portugal (2026)
